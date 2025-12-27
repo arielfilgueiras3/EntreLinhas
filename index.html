@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Entre Linhas</title>
+  <style>
+    body {
+      background: radial-gradient(circle at top, #1a1a1a, #000);
+      color: #eaeaea;
+      font-family: Georgia, "Times New Roman", serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+
+    .box {
+      max-width: 720px;
+      padding: 48px;
+    }
+
+    h1 {
+      font-weight: normal;
+      letter-spacing: 1px;
+      margin-bottom: 30px;
+    }
+
+    #question {
+      font-size: 1.3rem;
+      line-height: 1.6;
+      min-height: 120px;
+    }
+
+    button {
+      margin-top: 40px;
+      padding: 14px 30px;
+      background: transparent;
+      border: 1px solid #eaeaea;
+      color: #eaeaea;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background: #eaeaea;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Entre Linhas</h1>
+    <p id="question">Clique para puxar uma pergunta.</p>
+    <button onclick="newQuestion()">Puxar carta</button>
+  </div>
+
+  <script>
+    const questions = [
+
+      // VIDA & MENTE
+      "O que anda ocupando espaço demais na sua cabeça?",
+      "O que você evita pensar porque sabe que vai doer?",
+      "Quando foi a última vez que você mudou de ideia?",
+      "O que você sente, mas quase nunca diz?",
+      "O que te atravessa quando tudo fica em silêncio?",
+      "O que você aprendeu tarde demais?",
+      "O que você faz no automático e já não sabe por quê?",
+      "O que você tem medo de perder, mesmo fingindo desapego?",
+      "O que hoje te cansa mais do que deveria?",
+      "O que você não quer repetir na sua vida?",
+
+      // SOCIEDADE & COTIDIANO
+      "O que a sociedade normalizou e você acha estranho?",
+      "Em que momento o mundo começou a parecer barulhento demais?",
+      "O que virou regra, mas nunca foi combinado?",
+      "Quem decide o que é sucesso?",
+      "O que hoje é vendido como escolha, mas parece obrigação?",
+      "O que está sempre em debate, mas nunca muda?",
+      "O que você percebe que muita gente prefere ignorar?",
+      "O que significa viver bem hoje?",
+      "Quem se beneficia do cansaço coletivo?",
+      "O que você sente que está acabando sem alarde?",
+
+      // ARTE
+      "Quando algo deixa de ser arte para você?",
+      "A arte precisa incomodar?",
+      "O que te emociona sem pedir explicação?",
+      "Qual obra te atravessou sem pedir licença?",
+      "Arte precisa ser entendida?",
+      "O que você considera belo mesmo sem saber explicar?",
+      "Quando a arte vira produto?",
+      "O que ainda não foi dito artisticamente?",
+      "Qual silêncio também é uma forma de arte?",
+      "A arte salva ou só revela?",
+
+      // CULTURA & IDENTIDADE
+      "O que da sua cultura você carrega sem perceber?",
+      "O que foi apagado e virou tendência depois?",
+      "Quem decide o que é cultura válida?",
+      "O que você defende sem nunca ter estudado a fundo?",
+      "O que virou estética, mas nasceu como sobrevivência?",
+      "O que você acha que deveria ser lembrado?",
+      "O que foi ensinado errado sobre o passado?",
+      "O que te conecta com quem veio antes de você?",
+      "O que hoje é moda e amanhã será esquecido?",
+      "O que merece mais respeito do que recebe?",
+
+      // CORPO & EXISTÊNCIA
+      "O que o seu corpo anda tentando te dizer?",
+      "Quando você percebeu que o corpo também cansa da mente?",
+      "O que você aprendeu a suportar sem precisar?",
+      "O que você sente no corpo quando está em paz?",
+      "O que você ignora fisicamente por falta de tempo?",
+      "O que o descanso significa pra você?",
+      "O que te faz sentir presente no próprio corpo?",
+      "O que virou excesso disfarçado de cuidado?",
+      "O que você aprendeu a odiar no próprio corpo?",
+      "O que você reaprendeu a respeitar?",
+
+      // CULTURA POP & FRIVOLIDADES SÉRIAS
+      "O que você consome só para não ficar de fora?",
+      "Qual filme te marcou mais pelo momento do que pela história?",
+      "Que música já te entendeu melhor que pessoas?",
+      "O que você gosta, mas tem vergonha de admitir?",
+      "O que virou entretenimento, mas é sintoma?",
+      "Qual personagem te representa mais do que deveria?",
+      "O que você assiste quando quer desligar do mundo?",
+      "O que é subestimado por parecer bobo?",
+      "O que te conforta sem grandes explicações?",
+      "O que você revisita quando tudo fica confuso?",
+
+      // TEMPO, MEMÓRIA & FUTURO
+      "O que o tempo mudou em você?",
+      "O que você sente falta de um jeito que não volta?",
+      "O que ficou melhor com o tempo?",
+      "O que você deixou para depois por tempo demais?",
+      "O que você faria diferente se soubesse antes?",
+      "O que ainda pode ser reconstruído?",
+      "O que você espera do futuro sem saber explicar?",
+      "O que você tem medo de esquecer?",
+      "O que você precisa deixar ir?",
+      "O que você gostaria que fosse lembrado sobre você?"
+
+    ];
+
+    function newQuestion() {
+      const q = questions[Math.floor(Math.random() * questions.length)];
+      document.getElementById("question").innerText = q;
+    }
+  </script>
+</body>
+</html>
